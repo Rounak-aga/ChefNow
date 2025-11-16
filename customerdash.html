@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Customer Dashboard</title>
+  <style>
+    :root {
+      --orange: #ff7a22;
+      --orange-light: #ffb27a;
+      --green: #2e9f50;
+      --green-light: #6edc8f;
+      --bg-light: #f4f7f9;
+      --radius: 14px;
+      --shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: var(--bg-light);
+      display: flex;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: white;
+      padding: 25px 0;
+      box-shadow: 4px 0 15px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      font-size: 22px;
+      margin-bottom: 20px;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .menu-item {
+      padding: 14px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.25s ease;
+      border-left: 5px solid transparent;
+    }
+
+    .menu-item:hover {
+      background: var(--orange-light);
+      color: white;
+      border-left: 5px solid var(--orange);
+    }
+
+    /* Main Layout */
+    .main {
+      flex: 1;
+      padding: 30px;
+      overflow-y: auto;
+      display: flex;
+      gap: 30px;
+    }
+
+    /* Profile Card */
+    .profile-card {
+      width: 40%;
+      background: white;
+      padding: 25px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      height: fit-content;
+    }
+
+    .profile-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--orange);
+    }
+
+    .profile-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .profile-label {
+      font-weight: 600;
+      color: #555;
+    }
+
+    /* Right content section */
+    .right-section {
+      flex: 1;
+      background: white;
+      box-shadow: var(--shadow);
+      padding: 30px;
+      border-radius: var(--radius);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .info-box {
+      padding: 20px;
+      border-radius: var(--radius);
+      background-color: var(--orange-bg);
+      font-size: 16px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Dashboard</h2>
+    <div class="menu-item">Home</div>
+    <div class="menu-item">Profile</div>
+    <div class="menu-item">Book a Chef</div>
+    <div class="menu-item">Booked Chefs</div>
+    <div class="menu-item">Feedback</div>
+    <div class="menu-item">Contact Us</div>
+    <div class="menu-item" style="margin-top:auto; color:var(--orange); font-weight:700;">Logout</div>
+  </div>
+
+  <div class="main">
+    <!-- Profile Section -->
+    <div class="profile-card">
+      <div class="profile-title">Customer Profile</div>
+
+      <div class="profile-row"><span class="profile-label">Full Name:</span> <span>Sarthak Kumar</span></div>
+      <div class="profile-row"><span class="profile-label">Mobile:</span> <span>9876543210</span></div>
+      <div class="profile-row"><span class="profile-label">Address:</span> <span>Delhi, India</span></div>
+      <div class="profile-row"><span class="profile-label">Country:</span> <span>India</span></div>
+      <div class="profile-row"><span class="profile-label">State:</span> <span>Delhi</span></div>
+      <div class="profile-row"><span class="profile-label">Pincode:</span> <span>110092</span></div>
+      <div class="profile-row"><span class="profile-label">Family Members:</span> <span>4</span></div>
+    </div>
+
+    <!-- Right Section -->
+    
+  </div>
+</body>
+</html>

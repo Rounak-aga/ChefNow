@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup - ChefNow</title>
+    <link rel="stylesheet" href="signup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"> <!-- For icons -->
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <a href="index.html"><img src="https://source.unsplash.com/featured/?logo,chef" alt="ChefNow Logo" style="width: 50px; height: 50px; border-radius: 50%;"></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#login">Login</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="signup-section">
+        <div class="signup-container">
+            <div class="image-side">
+                <img src="./bond.png" width="400px" height="100%" alt="Chef cooking">
+            </div>
+            <div class="form-side">
+                <h2>Join ChefNow</h2>
+                <p>Create your account to get started.</p>
+                <form action="#" method="post" class="signup-form">
+                    <div class="role-selection">
+                        <label>
+                            <input type="radio" name="role" value="customer" checked>
+                            <span>Customer</span>
+                        </label>
+                        <label>
+                            <input type="radio" name="role" value="chef">
+                            <span>Chef</span>
+                        </label>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" name="email" placeholder="Email" required>
+                    </div>
+                    <div class="input-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" name="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="signup-btn" onclick="location.href='chef.html'">Sign Up</button>
+                </form>
+                <p class="login-link">Already have an account? <a href="#login">Login here</a></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 ChefNow. All rights reserved. | Contact: info@chefnow.com</p>
+        </div>
+    </footer>
+</body>
+</html>
